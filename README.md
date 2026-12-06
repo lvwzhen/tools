@@ -176,6 +176,7 @@
 ### UI Builders
 * [Windframe](https://www.devwares.com/windframe/)
 * [Particle Logo](https://particlelogo.com) - Turn a logo into a particle animation in the browser, then export dependency-free HTML, Vue 3 and React components, or video and GIF.
+* [Skillry Logo Animation Maker](https://skillry.dev/logo-animation-maker) - Free in-browser SVG/PNG logo reveal studio; exports watermark-free MP4, transparent WebM, or standalone animated SVG with no sign-up.
 
 ### Tools collection
 * [TryDocsy](https://trydocsy.com/) - Free, 100% browser-based PDF editing, image processing, and document conversion suite.
