@@ -199,3 +199,4 @@
 * [cv.cm](https://cv.cm/en/) - 110+ free tools that run in the browser: JSON formatter, Base64, hash, JWT decoder, regex tester, cron and timestamp converters, plus image resize/convert, PDF merge/split, QR codes and a few device tests (mic, keyboard). No sign-up, 8 languages.
 * [All Tools Verse](https://alltoolsverse.com/) - Free collection of browser-based utilities for formatting, encoding, conversion and API work. No sign-up.
 * [DevToolbox](https://dev-toolbox.io/) - 30 free developer tools: JSON formatter and diff, regex tester, JWT decoder, Base64, hashing, cron parser, YAML and CSV converters. Everything runs client-side, no sign-up.
+* [RealTest](https://realtest.org/free/) - Task-based index of no-login, watermark-free online PDF, image, audio, and vector tools verified across 53 tasks (656 native-artifact assessments across 534 public tool profiles), plus a client-side file inspector with zero uploads.
