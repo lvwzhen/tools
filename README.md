@@ -78,6 +78,7 @@
 * [FileOnTap](https://fileontap.com/heic-to-png/) - Free HEIC to PNG converter that runs 100% in the browser, no uploads
 * [BatchSet](https://batchset.com/tools/image-compressor) - Compress, resize or convert a whole folder of images at once, in the browser, nothing uploaded
 * [JFIF to JPG](https://jfiftojpg.app/) - Free JFIF to JPG/PNG converter that runs 100% in the browser, no uploads, no re-compression
+* [Picslimly](https://picslimly.com/) - Free client-side image compressor, SVG optimizer, format converter (WebP/AVIF/HEIC/PNG/JPG), and watermark remover that runs 100% in your browser with zero uploads
 
 ### JavaScript
 
