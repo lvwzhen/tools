@@ -62,6 +62,7 @@
 * [csssprites](http://csssprites.com/)
 * [css Should I Prefix](http://shouldiprefix.com/)
 * [CSS Unit Converter](https://cssunitconverter.com/)
+* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - 176 web animation techniques, each with a live demo, a few plain settings and a ready prompt to paste into an AI assistant. Free and open source, no sign-up.
 
 
 ### Image compression
