@@ -200,3 +200,4 @@
 * [cv.cm](https://cv.cm/en/) - 110+ free tools that run in the browser: JSON formatter, Base64, hash, JWT decoder, regex tester, cron and timestamp converters, plus image resize/convert, PDF merge/split, QR codes and a few device tests (mic, keyboard). No sign-up, 8 languages.
 * [All Tools Verse](https://alltoolsverse.com/) - Free collection of browser-based utilities for formatting, encoding, conversion and API work. No sign-up.
 * [DevToolbox](https://dev-toolbox.io/) - 30 free developer tools: JSON formatter and diff, regex tester, JWT decoder, Base64, hashing, cron parser, YAML and CSV converters. Everything runs client-side, no sign-up.
+* [Native IPTV Tools](https://nativetv.app/tools/) - 11 free, 100% client-side browser utilities for HLS stream testing, M3U/M3U8 editing, validation, and conversion, XMLTV EPG viewing and timezone shifting, SRT/WebVTT subtitle sync, and 4K bitrate calculation. Zero uploads, no sign-up.
