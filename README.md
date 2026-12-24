@@ -78,6 +78,7 @@
 * [BulkPicTools](https://bulkpictools.com/)
 * [FileOnTap](https://fileontap.com/heic-to-png/) - Free HEIC to PNG converter that runs 100% in the browser, no uploads
 * [BatchSet](https://batchset.com/tools/image-compressor) - Compress, resize or convert a whole folder of images at once, in the browser, nothing uploaded
+* [FreeCompressJPG](https://freecompressjpg.com) - Compress images to an exact size like 100KB, batch compress and resize, convert HEIC/WebP/PNG to JPG, in the browser, nothing uploaded
 * [JFIF to JPG](https://jfiftojpg.app/) - Free JFIF to JPG/PNG converter that runs 100% in the browser, no uploads, no re-compression
 
 ### JavaScript
