@@ -95,6 +95,7 @@
 * [Webkaka](http://pagespeed.webkaka.com/)
 * [GTmetrix](https://gtmetrix.com/)
 * [Redirect Checker](https://redirect-checker.autocompany.workers.dev/) - Analyze HTTP redirect chains and measure performance impact
+* [QuickSummit Redirect Map Checker](https://quicksummit.net/redirect-map-checker/) - Find extra hops and loops in a redirect CSV before deployment. Checks up to 500 rows in the browser.
 
 ### Color
 
