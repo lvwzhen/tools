@@ -169,6 +169,7 @@
 * [FastSitePHP](https://www.fastsitephp.com/en/playground)
 * [DataFormsJS](https://www.dataformsjs.com/en/playground)
 * [AnyChart Playground](https://playground.anychart.com/)
+* [HTML Viewer Cat](https://htmlviewercat.dev/) - Paste HTML or open a file and see the page at phone, tablet and computer sizes. Runs in the browser, no sign-up.
 
 ### CheatSheet
 * [Bootstrap CheatSheet](https://bootstrap-cheatsheet.themeselection.com/)
