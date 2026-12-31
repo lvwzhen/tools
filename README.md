@@ -41,6 +41,10 @@
 * [Mzu FaviconDL](https://favicondl.com/)
 * [Favikit](https://arnavjhajharia.github.io/favikit/) - Private in-browser favicon & app-icon generator (real multi-size .ico, Apple touch, Android, web manifest). Nothing uploaded.
 
+### Image converters
+
+* [TurnImageInto](https://turnimageinto.com/) - Free browser-only image tools (transparent PNG, pixel art, cross-stitch, silhouette, ASCII). No upload, no login. [Source](https://github.com/doublewater777/canvas-image-tools)
+
 ### CDN
 
 * [staticfile](http://www.staticfile.org/)
