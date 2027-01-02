@@ -180,6 +180,7 @@
 
 ### Tools collection
 * [TryDocsy](https://trydocsy.com/) - Free, 100% browser-based PDF editing, image processing, and document conversion suite.
+* [ChatProofPDF](https://chatproofpdf.com/) - Client-side browser utility that converts WhatsApp .txt/.zip exports (with photos) into Bates-numbered PDFs and CSVs offline (free 25-message sample, one-time paid full export).
 * [WebToolkit Pro](https://wtkpro.site/)
 * [FreeToolBox](https://www.freetoolbox.site/)
 * [Hreflang checker](https://localizely.com/hreflang-checker/)
